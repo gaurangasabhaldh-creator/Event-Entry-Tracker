@@ -1,7 +1,7 @@
 {
   "id": "/prerna-festival/",
-  "name": "Prerna Festival Management",
-  "short_name": "Prerna",
+  "name": "Event Management",
+  "short_name": "Event Entry",
   "description": "Attendance tracking, payments and transport for Prerna Festival",
   "start_url": "./index.html",
   "scope": "./",
